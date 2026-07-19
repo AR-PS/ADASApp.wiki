@@ -19,6 +19,7 @@ This allows the workarounds to be applied seamlessly and transparently. Users do
 #### 4. Store the workarounds in shared group forks/branches and temporarily update the corresponding .gitmodules entries.
 This provides the same seamless and transparent workflow as Option 3 while eliminating the risks associated with personal repositories. The shared group forks/branches are maintained as permanent locations for workarounds. This gives users a reproducible build process, minimizes manual steps, and greatly reduces the risk of accidental removal or modification of required workarounds.
 
+### Summary
 In summary, we never actively develop or maintain a fork/branch in parallel with the authoritative repository. Instead, the shared group forks/branches serve only as a temporary, transparent, and reproducible mechanism for hosting workarounds while the corresponding upstream PRs are under review and awaiting merge. 
 
 Once the upstream PRs are merged, RDASApp is updated to use the authoritative JCSDA repositories again. Although these workarounds are temporary from the perspective of the RRFS development lifecycle, they remain as frozen snapshots in the Git history. This preserves a complete and reproducible record, allowing users to check them out at any time in the future to investigate, reproduce, or compare previous experiments.
