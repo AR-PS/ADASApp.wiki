@@ -4,7 +4,7 @@ NO, WE DO NOT DO THAT! **The JCSDA repositories/branches always remain our autho
 
 At the same time, there is an unavoidable gap between our fast-paced operational development and the JCSDA PR review timeline. It is not uncommon for PRs to take several months—and, in extreme cases, 1–2 years—to be merged. This is understandable, as different organizations naturally have different priorities and schedules. However, our operational development cannot wait for every upstream PR to be merged before conducting real-time or retrospective experiments.
 
-As a results, **we have to use unofficial codes anyway when the corresponding PRs are pending**.
+As a results, **we inevitably have to use development code that has not yet been merged while the corresponding PRs are pending.**.
 
 We may have the following options:
 #### 1. Store the workarounds inside `RDASApp/_workarounds_` and automatically copy files into place during the build.
