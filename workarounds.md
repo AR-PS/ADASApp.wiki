@@ -4,7 +4,7 @@ NO, WE DO NOT DO THAT! **The JCSDA repositories/branches always remain our autho
 
 At the same time, there is an unavoidable gap between our fast-paced operational development and the JCSDA PR review timeline. It is not uncommon for PRs to take several months—and, in extreme cases, 1–2 years—to be merged. This is understandable, as different organizations naturally have different priorities and schedules. However, our operational development cannot wait for every upstream PR to be merged before conducting real-time or retrospective experiments.
 
-As a results, **we inevitably have to use development code that has not yet been merged while the corresponding PRs are pending.**.
+As a results, **we inevitably have to use development code that has not yet been merged while the corresponding PRs are pending.**
 
 We may have the following options:
 #### 1. Store the workarounds inside `RDASApp/_workarounds_` and automatically copy files into place during the build.
@@ -24,4 +24,4 @@ In summary, we never actively develop or maintain a fork/branch in parallel with
 
 Once the upstream PRs are merged, RDASApp is updated to use the authoritative JCSDA repositories again. 
 
-Although these workarounds are temporary from the perspective of the RRFS development lifecycle, they remain as frozen snapshots in the Git history. This preserves a complete and reproducible record, allowing users to check them out at any time in the future to investigate, reproduce, or compare previous experiments.
+Although the workaround mechanism is temporary in the RRFS development lifecycle, the specific workaround code remains as frozen snapshots in the Git history. This preserves a complete and reproducible record, allowing users to check them out at any time in the future to investigate, reproduce, or compare previous experiments.
